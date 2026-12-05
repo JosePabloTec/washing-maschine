@@ -288,7 +288,6 @@ void shut_down_everything(){
     Motor = 0;
     Motor2 = 0;
     Buzzer = 0;
-    
 }
 
 
@@ -456,7 +455,7 @@ void Enable_Interrupts() {
     INT0IF = 0;               // Clear INT0 flag
     INT2IF = 0;               // Clear INT2 flag
 
-    INT0IE = 1;               // Enable RB0 / INPWM is characterized by three main concepts: frequency, period, and duty cycle. Frequency refers to the number of complete ON-OFF cycles generated per second, measured in Hertz (Hz). Period is the time required to complete one cycle and is inversely proportional to frequency. Finally, the duty cycle represents the percentage of each period during which the signal remains HIGH. The PIC18F4550 has a built-in PWM module, so it is very convenient to use this strategy to control motor speed. T0 interrupt
+    INT0IE = 1;               // Enable RB0 / INPWM
     INT2IE = 1;               // Enable RB2 / INT2 interrupt
     GIE = 1;                  // Enable global interrupts
 }
